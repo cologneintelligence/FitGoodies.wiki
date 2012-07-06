@@ -60,6 +60,8 @@ Now you can write your expectations on table ```STORE```
 
 the output:
 
-![fitoutput.png](fitoutput.png)
+![output](https://github.com/kia/FitGoodies/wiki/fitoutput.png)
+
+
 
 
