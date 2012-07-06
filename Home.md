@@ -60,8 +60,9 @@ Now you can write your expectations on table ```STORE```
 
 the output:
 
-![output](https://github.com/kia/FitGoodies/wiki/fitoutput.png)
+![output](/kia/FitGoodies/wiki/fitoutput.png)
 
+[First steps ...](/kia/FitGoodies/wiki/FirstSteps)
 
 
 
