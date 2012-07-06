@@ -58,6 +58,8 @@ Now you can write your expectations on table ```STORE```
 	</tr>
 </table>
 
-and this is the output:
+the output:
 
 ![fitoutput.png](fitoutput.png)
+
+
