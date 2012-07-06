@@ -58,6 +58,6 @@ Now you can write your expectations on table ```STORE```
 	</tr>
 </table>
 
-run FitGoodies, which is possible in several different ways, and this is the output:
+and this is the output:
 
-![](fitoutput.png)
+![fitoutput.png](fitoutput.png)
