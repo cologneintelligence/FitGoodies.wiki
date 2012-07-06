@@ -4,8 +4,8 @@ Fit (Framework for Integration Tests) [http://fit.c2.com/](http://fit.c2.com/) w
 
 FitGoodies is an extension library for Fit. It extends Fit by many features such as checking database tables, e-mail content and file content. FitGoodies is actually more than that. 
 
-|fitgoodies.database.SetupFixture|
-|de.cologneintelligence.fitgoodies.database.SetupFixture|
+|fitgoodies.database.SetupFixture||
+|de.cologneintelligence.fitgoodies.database.SetupFixture||
 |user     | ${System.getProperty(jdbc.user)}|
 |password |${System.getProperty(jdbc.password)}|
 |provider |com.mysql.jdbc.Driver|
