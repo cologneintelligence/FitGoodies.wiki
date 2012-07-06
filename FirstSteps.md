@@ -24,71 +24,71 @@ To use FitGoodies an an existing project, add the following lines to your pom.xm
 
 ```
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
-        ...
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  ...
+  <dependencies>
+    <dependency>
+      <groupId>de.cologneintelligence</groupId>
+      <artifactId>fitgoodies</artifactId>
+      <version>1.2.1</version>
+    </dependency>
+    ...
+  </dependencies>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-antrun-plugin</artifactId>
+        <!-- dependencies is optional, use whatever you need -->
         <dependencies>
-                <dependency>
-                        <groupId>de.cologneintelligence</groupId>
-                        <artifactId>fitgoodies</artifactId>
-                        <version>1.2.1</version>
-                </dependency>
-                ...
+          <dependency>
+            <groupId>org.apache.derby</groupId>
+            <artifactId>derby</artifactId>
+            <version>10.1.3.1</version>
+          </dependency>
+          <dependency>
+            <groupId>log4j</groupId>
+            <artifactId>log4j</artifactId>
+            <version>1.2.14</version>
+          </dependency>
         </dependencies>
-        <build>
-                <plugins>
-                        <plugin>
-                                <groupId>org.apache.maven.plugins</groupId>
-                                <artifactId>maven-antrun-plugin</artifactId>
-                                <!-- dependencies is optional, use whatever you need -->
-                                <dependencies>
-                                        <dependency>
-                                                <groupId>org.apache.derby</groupId>
-                                                <artifactId>derby</artifactId>
-                                                <version>10.1.3.1</version>
-                                        </dependency>
-                                        <dependency>
-                                                <groupId>log4j</groupId>
-                                                <artifactId>log4j</artifactId>
-                                                <version>1.2.14</version>
-                                        </dependency>
-                                </dependencies>
-                                <executions>
-                                        <execution>
-                                                <id>default</id>
-                                                <phase>integration-test</phase>
-                                                <goals>
-                                                        <goal>run</goal>
-                                                </goals>
-                                                <inherited>true</inherited>
-                                                <configuration>
-                                                        <tasks>
-                                                                <property name="tests" value="${basedir}/src/test/fixtures" />
-                                                                <property name="target" value="${project.build.directory}/test/fixtures" />
-                                                                <property name="reltarget" value="test/fixtures" />
-                                                                
-                                                                <copy todir="${target}">
-                                                                        <fileset dir="${tests}" erroronmissingdir="false"
-                                                                                casesensitive="false" excludes="**/*.html" />
-                                                                </copy>
-                                                                
-                                                                <java classname="de.cologneintelligence.fitgoodies.runners.DirectoryRunner" 
-                                                                                dir="${project.build.directory}"
-                                                                                fork="true" failonerror="true">
-                                                                        <classpath>
-                                                                                <path refid="maven.test.classpath" />
-                                                                        </classpath>
-                                                                        <arg value="${tests}" />
-                                                                        <arg value="${reltarget}" />
-                                                                        <arg value="utf-8" />
-                                                                </java>
-                                                        </tasks>
-                                                </configuration>
-                                        </execution>
-                                </executions>
-                        </plugin>
-                        ...
-                </plugins>
-        </build>
+        <executions>
+          <execution>
+            <id>default</id>
+            <phase>integration-test</phase>
+            <goals>
+              <goal>run</goal>
+            </goals>
+            <inherited>true</inherited>
+            <configuration>
+              <tasks>
+                <property name="tests" value="${basedir}/src/test/fixtures" />
+                <property name="target" value="${project.build.directory}/test/fixtures" />
+                <property name="reltarget" value="test/fixtures" />
+                
+                <copy todir="${target}">
+                  <fileset dir="${tests}" erroronmissingdir="false"
+                           casesensitive="false" excludes="**/*.html" />
+                </copy>
+                
+                <java classname="de.cologneintelligence.fitgoodies.runners.DirectoryRunner" 
+                      dir="${project.build.directory}"
+                      fork="true" failonerror="true">
+                  <classpath>
+                    <path refid="maven.test.classpath" />
+                  </classpath>
+                  <arg value="${tests}" />
+                  <arg value="${reltarget}" />
+                  <arg value="utf-8" />
+                </java>
+              </tasks>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+      ...
+    </plugins>
+  </build>
 </project>
 ```
 
@@ -129,7 +129,6 @@ $ mkdir reports
 $ java -classpath lib/fit.jar:lib/fitgoodies.jar de.cologneintelligence.fitgoodies.runners.AutoRunner fit-testsuite/ reports/ utf-16
 ```
 
-The rest of this document describes how to write small test cases.
-Fit basics
+
 
 
