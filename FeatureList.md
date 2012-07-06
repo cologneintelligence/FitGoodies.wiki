@@ -16,13 +16,20 @@ FitGoodies features
     </td></tr><tr><td> fitgoodies.references </td><td> SetupFixture </td><td> register new <a class="wiki" href="/apps/trac/fitgoodies/wiki/CrossReferences">CrossReferenceProcessors</a> at runtime 
     </td></tr><tr><td> fitgoodies.runners </td><td> RunFixture </td><td> specify files and directory to build up a test-suite 
     </td></tr><tr><td> fitgoodies.selenium </td><td> SetupFixture </td><td> setup usage of com.thoughtworks.selenium.HttpCommandProcessor-Api  
-    </td></tr><tr><td> fitgoodies.selenium </td><td> <a class="wiki" href="/apps/trac/fitgoodies/wiki/SeleniumFixture">SeleniumFixture</a> </td><td> usage of com.thoughtworks.selenium.HttpCommandProcessor-Api  
-</td></tr></tbody></table>
+    </td></tr><tr><td> fitgoodies.selenium </td><td> <a class="wiki" href="/apps/trac/fitgoodies/wiki/SeleniumFixture">SeleniumFixture</a> </td><td> usage of com.thoughtworks.selenium.HttpCommandProcessor-Api</td></tr></tbody></table>
+
+
+----------
+
 <p>
   (1) to use this, you need log4j in your CLASSPATH <br>
   (2) to use this, you need javamail in your CLASSPATH
 </p>
-<h2 id="Importantclassesbynamespace">Important classes by namespace<a title="Link to this section" href="#Importantclassesbynamespace" class="anchor"> ¶</a></h2>
+
+----------
+
+# Important classes by namespace #
+
 <table class="wiki">
   <tbody><tr><td> fitgoodies.util </td><td> FixtureTools </td><td> helper tools for new fixtures 
     </td></tr><tr><td> fitgoodies.adapters </td><td> <a class="wiki" href="/apps/trac/fitgoodies/wiki/TypeAdapters">AbstractTypeAdapter</a>, TypeAdapterHelper </td><td> build and register new TypeAdapters at runtime 
