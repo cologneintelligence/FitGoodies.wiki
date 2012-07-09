@@ -156,13 +156,13 @@ The new features
 _Note_:
 These texts are rather short and not complete. If a feature sounds interesting, read at least the java docs or better: the source. If the source is not clean enough, open a ticket.
 
-- Read about the new Features in RowFixtures, ColumnFixtures and ActionFixtures
-- Read about CrossReferences
-- Read about TypeAdapters
-- Read about Aliases
-- Read about ParsingDates
-- Read about SeleniumFixtures
-- Read about FileProcessing
-- Read about MailProcessing
-- Read about DataBaseProcessing
-- Read about SetUpTearDownFiles 
+- Read about the new Features in [[RowFixtures]], [[ColumnFixtures]] and [[ActionFixtures]]
+- Read about [[CrossReferences]]
+- Read about [[TypeAdapters]]
+- Read about [[Aliases]]
+- Read about [[ParsingDates]]
+- Read about [[SeleniumFixtures]]
+- Read about [[FileProcessing]]
+- Read about [[MailProcessing]]
+- Read about [[DataBaseProcessing]]
+- Read about [[SetUpTearDownFiles ]]
