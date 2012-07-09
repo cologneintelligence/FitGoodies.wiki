@@ -6,7 +6,7 @@ This document describes how to use FitGoodies.
 Using FitGoodies with Maven
 ---------------------------
 
-FitGoodies is available in mavens central repository. There is no need to setup maven in any special way and you can safely skip this section. However, if you want to, you can can install FitGoodies from source.
+FitGoodies is available in mavens central repository. There is no need to setup maven in any special way and you can safely skip this section. However, if you want to, you can can [install FitGoodies from source](install-from-source).
 
 ### Creating a project
 
