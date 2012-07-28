@@ -4,7 +4,7 @@ Tables can be parameterized with [[TableParameters]]. But FitGoodies also suppor
 
 The best example is the [[ColumnFixture]]. Imagine, you have a column which holds times, and another one which holds dates. How to tell Fit the format of the columns? How about this?
 <table>
-<tr><th>MyFixture</th><td></th><td></td><td></td></tr>
+<tr><th>MyFixture</th><td></td><td></td></tr>
 <tr><th>d1[de_DE, dd.MM.yyyy]</th><th>d2[en_US hh:mm]</th><th>combined?[en_US, MM/dd/yyyy hh:mm:ss]</th></tr>
 <tr><td>01.03.2009</td><td>20:15</td><td>03/01/2009 20:15:00</td></tr>
 <tr><td>08.05.2005</td><td>00:07</td><td>08/05/2005 00:07:00</td></tr>
