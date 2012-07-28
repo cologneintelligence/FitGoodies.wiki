@@ -15,7 +15,7 @@ To select a text file in /tmp, use:
 </td></tr><tr><td> encoding </td><td> utf-8 
 </td></tr></table>
 
-Every fixture that inherits AbstractFileFixture (```CSVFileRecordFixture```, ```DelimiterFileRecordFixture```, ```FixedLengthFileRecordFixture```, ```XMLFileFixture```) now uses the first text file in /tmp. You can override this behavior using the [[parameters]] _directory_, _pattern_ and _encoding_. Instead of _directory_ and _pattern_, _file_ can be used to specify an exact path name. See the next sections for examples.
+Every fixture that inherits AbstractFileFixture (```CSVFileRecordFixture```, ```DelimiterFileRecordFixture```, ```FixedLengthFileRecordFixture```, ```XMLFileFixture```) now uses the first text file in /tmp. You can override this behavior using the [[TableParameters]] _directory_, _pattern_ and _encoding_. Instead of _directory_ and _pattern_, _file_ can be used to specify an exact path name. See the next sections for examples.
 
 ## Processing XML-Files
 
@@ -70,11 +70,11 @@ This fixture checks the file:
 </td></tr><tr><td> This is row 2 </td><td> This -&gt; "", is crazy </td><td> 42 
 </td></tr></table>
 
-The CSVFileFixture supports two additional [[parameters]]: _delimiter_ and _mask_. If not set, _delimiter_, which separates records, defaults to comma (,) and _mask_, which is used to mask delimiters, defaults to the double quote character (").
+The CSVFileFixture supports two additional [[TableParameters]]: _delimiter_ and _mask_. If not set, _delimiter_, which separates records, defaults to comma (,) and _mask_, which is used to mask delimiters, defaults to the double quote character (").
 
 ### Processing more simple files
 
-If the masking of delimiters is not needed, FitGoodies also provides the DelimiterFileRecordFixture. It takes one [parameter](Parameters): _delimiter_.
+If the masking of delimiters is not needed, FitGoodies also provides the DelimiterFileRecordFixture. It takes one [parameter](TableParameters): _delimiter_.
 
 The above example, transformed:
 
@@ -115,4 +115,4 @@ In addition, the records are separated by newlines, which have no meaning, so we
 </td></tr><tr><td> 1 </td><td> 193239480X </td><td> Ant in Action </td><td> Steve Loughran, Erik Hatcher </td><td> 31.49 
 </td></tr></table>
 
-_skipEOL_ is the only [parameter](Parameters) of this fixture, it defaults to false.
+_skipEOL_ is the only [parameter](TableParameters) of this fixture, it defaults to false.
