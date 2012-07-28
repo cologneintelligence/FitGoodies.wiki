@@ -11,7 +11,7 @@ To do a FitGoodies release, follow these steps:
 * Run mvn release:prepare, provide the new version number(s). Note: On tests, this did not work with cygwin, use either linux or cmd.exe in Windows. You also need your gnupg-Key here!
 * Run mvn release:perform
 * Follow [Step 8 of the above user guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8.ReleaseIt)
-* Update the [FirstSteps] page 
+* Update the [[FirstSteps]] page 
 
 ## Release a new jar version (sourceforge)
 
