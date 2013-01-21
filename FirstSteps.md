@@ -18,6 +18,16 @@ mvn archetype:create -DarchetypeVersion=1.2.3 \
 -DgroupId=org.example -DartifactId=myProject -Dversion=1.0
 ```
 
+or use the newer way:
+
+```
+mvn archetype:generate -B -archetypeCatalog=local
+  -DarchetypeVersion=1.2.3 \
+  -DarchetypeArtifactId=archetype-fitgoodies-quickstart \
+  -DarchetypeGroupId=de.cologneintelligence \
+  -DgroupId=org.example -DartifactId=myProject -Dversion=1.0
+```
+
 and replace "org.example" and "myProject" with more specific values.
 
 ### Using FitGoodies in an existing project
