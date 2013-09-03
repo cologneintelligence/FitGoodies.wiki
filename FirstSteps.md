@@ -21,7 +21,7 @@ mvn archetype:create -DarchetypeVersion=1.2.3 \
 or use the newer way:
 
 ```
-mvn archetype:generate -B -archetypeCatalog=local
+mvn archetype:generate -B -archetypeCatalog=local \
   -DarchetypeVersion=1.2.3 \
   -DarchetypeArtifactId=archetype-fitgoodies-quickstart \
   -DarchetypeGroupId=de.cologneintelligence \
