@@ -12,7 +12,7 @@ FitGoodies is available in mavens central repository. There is no need to setup 
 
 To create a project that uses fitgoodies, simply copy/type:
 ```
-mvn archetype:create -DarchetypeVersion=1.2.3 \
+mvn archetype:create -DarchetypeVersion=1.2.4 \
 -DarchetypeArtifactId=archetype-fitgoodies-quickstart \
 -DarchetypeGroupId=de.cologneintelligence \
 -DgroupId=org.example -DartifactId=myProject -Dversion=1.0
@@ -22,7 +22,7 @@ or use the newer way:
 
 ```
 mvn archetype:generate -B -DarchetypeCatalog=local \
-  -DarchetypeVersion=1.2.3 \
+  -DarchetypeVersion=1.2.4 \
   -DarchetypeArtifactId=archetype-fitgoodies-quickstart \
   -DarchetypeGroupId=de.cologneintelligence \
   -DgroupId=org.example -DartifactId=myProject -Dversion=1.0
