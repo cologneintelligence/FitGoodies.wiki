@@ -21,16 +21,16 @@ Run the FIT tests.
 
 | Name  | Description |
 | ------------- | ------------- |
-| 'outputDir'  | Output directory for FIT report. **Default value:** 'target/fit' |
-| 'fixturesDir'  | Directory for the FIT tests. **Default value:** 'src/test/fixtures'  |
+| `outputDir`  | Output directory for FIT report. **Default value:** `target/fit` |
+| `fixturesDir`  | Directory for the FIT tests. **Default value:** `src/test/fixtures`  |
 
 ### Optional Parameters
 
 | Name  | Description |
 | ------------- | ------------- |
-| 'limits`  | An array of test names, that should be run.  |
-| 'additionalClasspathElements'  | An array of files, that should be added to the classpath.  |
-| 'forkJvmArgs'  | An array of JVM args for the fork process.  |
+| `limits`  | An array of test names, that should be run.  |
+| `additionalClasspathElements`  | An array of files, that should be added to the classpath.  |
+| `forkJvmArgs`  | An array of JVM args for the fork process.  |
 
 
 ## verify
