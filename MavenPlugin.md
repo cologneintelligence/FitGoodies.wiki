@@ -35,5 +35,3 @@ Run the FIT tests.
 
 ## verify
 Verify the FIT test results.
-
-### Optional Parameters
