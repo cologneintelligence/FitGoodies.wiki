@@ -4,13 +4,13 @@ FitGoodies Maven Plugin
 FitGoodies Maven plugin helps running FIT tests with Maven. 
 
 The Maven coordinates for this plugin are
-´´´
+```
 <dependency>
   <groupId>de.cologneintelligence</groupId>
   <artifactId>fitgoodies-maven-plugin</artifactId>
   <version>1.3.0</version>
 </dependency>
-´´´
+```
 
 # Goals
 
@@ -21,8 +21,8 @@ Run the FIT tests.
 
 | Name  | Description |
 | ------------- | ------------- |
-| 'outputDir'  | Output directory for FIT report. *Default value:* 'target/fit' |
-| 'fixturesDir'  | Directory for the FIT tests. *Default value:* 'src/test/fixtures'  |
+| 'outputDir'  | Output directory for FIT report. **Default value:** 'target/fit' |
+| 'fixturesDir'  | Directory for the FIT tests. **Default value:** 'src/test/fixtures'  |
 
 ### Optional Parameters
 
