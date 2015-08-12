@@ -72,13 +72,6 @@ This fixture checks the file:
 
 The CSVFileFixture supports two additional [[TableParameters]]: _delimiter_ and _mask_. If not set, _delimiter_, which separates records, defaults to comma (,) and _mask_, which is used to mask delimiters, defaults to the double quote character (").
 
-If you expect an empty CSV file, then write the fixture like:
-<table>
-<tr><td>fitgoodies.file.CSVFileFixture </td><td> pattern = \d+\.csv </td><td> 
-</td></tr>
-<tr><td></td></tr>
-</table>
-
 ### Processing more simple files
 
 If the masking of delimiters is not needed, FitGoodies also provides the DelimiterFileRecordFixture. It takes one [parameter](TableParameters): _delimiter_.
